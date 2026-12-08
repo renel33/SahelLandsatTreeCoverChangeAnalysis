@@ -91,7 +91,7 @@ landsat_tree_analysis/
 │   └── change_validation.ipynb    # Change detection validation
 ├── validation/                    # Shapefiles for accuracy assessment
 ├── shapefiles/                    # Study-area boundary files
-├── maurice_model/                 # Pre-trained U-Net weights (.h5)
+│                                  # (model weights in vegetation_mask_model repo)
 ├── requirements.txt
 ├── LICENSE
 └── README.md
@@ -154,7 +154,8 @@ The full Landsat-derived tree cover prediction tiles (~2 TB) are archived at:
 
 > **Zenodo DOI**: [to be added upon publication]
 
-The pre-trained model weights are in `maurice_model/` (U-Net trained on 25 cm Planet imagery over Niger, 2019; see paper Methods for details). The model file is tracked via Git LFS due to its size.
+The tree cover detection model (U-Net trained on PlanetScope imagery at 25 cm resolution) and its trained weights are in a separate repository:
+https://github.com/renel33/vegetation_mask_model
 
 ---
 
